@@ -1,0 +1,3 @@
+# Ignore all subdirectories. This allows cloning repos or creating worktrees inside the flake's directory, if you want to.
+# The flake itself uses a flat directory structure and is therefore unaffected.
+*/
